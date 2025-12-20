@@ -1,0 +1,40 @@
+{
+    "name": "Start Development Server",
+    "description": "Start the NestJS development server with hot reload",
+    "command": "npm run start:dev"
+},
+{
+    "name": "Start Docker Services",
+    "description": "Start MongoDB, Redis, and Backend using Docker Compose",
+    "command": "docker-compose up -d"
+},
+{
+    "name": "Stop Docker Services",
+    "description": "Stop all Docker services",
+    "command": "docker-compose down"
+},
+{
+    "name": "View Docker Logs",
+    "description": "View logs from all Docker containers",
+    "command": "docker-compose logs -f"
+},
+{
+    "name": "Build Project",
+    "description": "Build the NestJS project",
+    "command": "npm run build"
+},
+{
+    "name": "Run Tests",
+    "description": "Run all tests",
+    "command": "npm test"
+},
+{
+    "name": "MongoDB Shell",
+    "description": "Connect to MongoDB shell in Docker",
+    "command": "docker exec -it uber-clone-mongodb mongosh -u admin -p password"
+},
+{
+    "name": "Redis CLI",
+    "description": "Connect to Redis CLI in Docker",
+    "command": "docker exec -it uber-clone-redis redis-cli"
+}
